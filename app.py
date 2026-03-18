@@ -31,13 +31,13 @@ if project == "Secret Code Language":
 
         for word in words:
             if mode == "Coding":
-                if len(word) >= 3:
+                if len(word) > 3:
                     res = get_chars() + word[1:] + word[0] + get_chars()
                     new_words.append(res)
                 else:
                     new_words.append(word[::-1])
             else: # Decoding
-                if len(word) >= 3:
+                if len(word) > 3:
                     st_new = word[3:-3]
                     res = st_new[-1] + st_new[:-1]
                     new_words.append(res)
