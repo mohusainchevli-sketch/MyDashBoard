@@ -18,7 +18,7 @@ project = st.sidebar.radio("Select a Project", [
 
 # --- PROJECT 1: SECRET CODE ---
 if project == "Secret Code Language":
-    st.title("🔐 Secret Code Language")
+    st.title("Secret Code Language")
     
     msg = st.text_input("Enter message:")
     mode = st.radio("Action:", ["Coding", "Decoding"])
@@ -48,7 +48,7 @@ if project == "Secret Code Language":
 
 # --- PROJECT 2: SNAKE WATER GUN ---
 elif project == "Snake Water Gun Game":
-    st.title("🐍 Snake Water Gun")
+    st.title("Snake Water Gun")
     
     youDict = {"Snake": 1, "Water": -1, "Gun": 0}
     revDict = {1: "Snake", -1: "Water", 0: "Gun"}
@@ -62,13 +62,13 @@ elif project == "Snake Water Gun Game":
         
         if comp == you: st.warning("It's a Draw!")
         elif (comp == -1 and you == 1) or (comp == 1 and you == 0) or (comp == 0 and you == -1):
-            st.success("You Win! 🎉")
+            st.success("You Win! ")
         else:
-            st.error("You Lose! 💀")
+            st.error("You Lose! ")
 
 # --- PROJECT 3: LIBRARY MANAGER ---
 elif project == "Library Manager":
-    st.title("📚 Library Manager")
+    st.title("Library Manager")
     
     # Using Session State to keep the list alive in the browser
     if 'books' not in st.session_state:
@@ -82,11 +82,11 @@ elif project == "Library Manager":
 
     st.write(f"Total Books: {len(st.session_state.books)}")
     for b in st.session_state.books:
-        st.text(f"📖 {b}")
+        st.text(f" {b}")
 
 # --- PROJECT 4: PDF MERGER ---
 elif project == "PDF Merger":
-    st.title("📄 PDF Merger")
+    st.title("PDF Merger")
     st.info("Upload multiple PDFs to merge them into one.")
     
     uploaded_files = st.file_uploader("Choose PDF files", accept_multiple_files=True, type="pdf")
@@ -105,7 +105,7 @@ elif project == "PDF Merger":
 
 # --- PROJECT 5: NEWS APP ---
 elif project == "News App":
-    st.title("📰 Real-time News")
+    st.title("Real-time News")
     query = st.text_input("Topic (e.g., Cricket, Tech):", "India")
     
     if st.button("Get News"):
@@ -122,7 +122,7 @@ elif project == "News App":
 
 # --- PROJECT 6: WATER REMINDER ---
 elif project == "Water Reminder":
-    st.title("💧 Water Reminder")
+    st.title(" Water Reminder")
     st.write("On a browser, we use visual alerts instead of desktop popups.")
     
     minutes = st.number_input("Remind me every (minutes):", min_value=1, value=60)
